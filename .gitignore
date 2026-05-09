@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Sensitive files
+assets/*.pptx
+*.pptx
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dev certs
+*.pem
+*.key
+*.crt
+
+# Python stuff
+__pycache__/
+*.pyc
